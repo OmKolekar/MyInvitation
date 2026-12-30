@@ -1,0 +1,12 @@
+{
+  "name": "@invitation/build-tooling",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./vite": "./src/vite-factory.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}

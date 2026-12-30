@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <defs>
+    <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B121D"/>
+      <stop offset="100%" stop-color="#2E080E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2D78B"/>
+      <stop offset="50%" stop-color="#C99E46"/>
+      <stop offset="100%" stop-color="#9A7225"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#velvet)"/>
+  <rect x="28" y="28" width="544" height="704" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+  <path d="M80 700 L80 290 Q80 120 300 90 Q520 120 520 290 L520 700 Z" fill="#3B0B13" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M110 680 L110 305 Q110 155 300 128 Q490 155 490 305 L490 680 Z" fill="none" stroke="#E8C97A" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="300" cy="300" r="105" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="300" cy="300" r="78" fill="#4A0E17" stroke="url(#gold)" stroke-width="2"/>
+  <text x="300" y="314" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#F2D78B" letter-spacing="4">R &amp; D</text>
+  <text x="300" y="475" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#E8C97A" letter-spacing="3">ROYAL UNION</text>
+  <text x="300" y="515" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#FAF3E3" opacity="0.85">SAHYADRI &amp; PESHWAI HERITAGE</text>
+</svg>

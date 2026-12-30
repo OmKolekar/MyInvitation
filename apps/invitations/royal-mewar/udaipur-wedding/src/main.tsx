@@ -1,0 +1,17 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { App } from './App.tsx';
+import './styles/theme.css';
+import './styles/ornaments.css';
+import './styles/sections.css';
+
+const rootElement = document.getElementById('root');
+if (!rootElement) {
+  throw new Error('Root container #root not found.');
+}
+
+createRoot(rootElement).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);

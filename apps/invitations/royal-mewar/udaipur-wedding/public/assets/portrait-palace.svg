@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#350A12"/>
+      <stop offset="65%" stop-color="#6B1220"/>
+      <stop offset="100%" stop-color="#C99E46"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#sky)"/>
+  <rect x="28" y="28" width="544" height="704" fill="none" stroke="#E8C97A" stroke-width="2"/>
+  <circle cx="300" cy="230" r="72" fill="#F2D78B" opacity="0.22"/>
+  <circle cx="300" cy="230" r="44" fill="#F2D78B" opacity="0.45"/>
+  <path d="M90 540 L140 430 L175 430 L195 360 L230 430 L265 430 L300 310 L335 430 L370 430 L405 360 L425 430 L460 430 L510 540 Z" fill="#221815" stroke="#C99E46" stroke-width="2"/>
+  <rect x="70" y="540" width="460" height="160" fill="#2A0A10" stroke="#C99E46" stroke-width="1.5"/>
+  <path d="M120 590 Q300 565 480 590" fill="none" stroke="#E8C97A" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M150 625 Q300 605 450 625" fill="none" stroke="#E8C97A" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="300" y="675" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#FAF3E3" letter-spacing="3">SHANIWAR WADA &amp; PUNE</text>
+</svg>

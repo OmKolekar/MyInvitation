@@ -1,0 +1,18 @@
+services:
+  royal-mewar-udaipur-wedding:
+    build:
+      context: ../..
+      dockerfile: infra/docker/Dockerfile
+      args:
+        CLIENT_SLUG: royal-mewar
+        OCCASION_SLUG: udaipur-wedding
+    ports:
+      - "8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped

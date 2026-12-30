@@ -1,0 +1,206 @@
+/* Family Lineage */
+.family-badge {
+  display: inline-block;
+  padding: 0.2rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background: var(--royal-maroon);
+  color: var(--royal-gold-light);
+  font-size: 0.84rem;
+  margin-bottom: 0.75rem;
+}
+
+.family-parents {
+  font-size: 1.25rem;
+  margin-bottom: 0.55rem;
+}
+
+.family-note {
+  color: var(--royal-ink-muted);
+  margin-bottom: 0.55rem;
+}
+
+.lineage-toggle-wrap {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.royal-outline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--royal-maroon);
+  background: transparent;
+  color: var(--royal-maroon);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.royal-outline-btn:hover {
+  background: var(--royal-maroon);
+  color: var(--royal-gold-light);
+}
+
+.lineage-extra {
+  margin-top: 0.9rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--royal-gold);
+  font-size: 0.95rem;
+}
+
+/* Schedule Cards */
+.event-card-main {
+  border-color: var(--royal-maroon);
+  background: linear-gradient(180deg, #fffdf7 0%, #f1dfb9 100%);
+}
+
+.event-meta-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.9rem 0;
+  font-size: 0.95rem;
+}
+
+.event-meta-row strong {
+  color: var(--royal-maroon);
+}
+
+/* Venue & Gallery */
+.royal-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.72rem 1.45rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--royal-gold);
+  background: var(--royal-maroon);
+  color: var(--royal-gold-light);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.royal-cta-btn:hover {
+  background: var(--royal-crimson);
+}
+
+.quote-parchment {
+  max-width: 780px;
+  margin: 0 auto 2.25rem;
+  text-align: center;
+  padding: 1.75rem 1.5rem;
+  border-top: 2px solid var(--royal-gold);
+  border-bottom: 2px solid var(--royal-gold);
+  background: rgba(243, 230, 206, 0.55);
+}
+
+.quote-shloka {
+  font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+  font-weight: 700;
+  color: var(--royal-maroon);
+  margin-bottom: 0.65rem;
+}
+
+.gallery-figure {
+  margin: 0;
+  text-align: center;
+}
+
+.gallery-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 760;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1.5px solid var(--royal-gold);
+  background: var(--royal-maroon-deep);
+}
+
+.gallery-caption {
+  margin-top: 0.75rem;
+  font-weight: 600;
+  color: var(--royal-maroon);
+}
+
+/* Reveal Motion */
+.reveal-block {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 520ms ease, transform 520ms ease;
+}
+
+.reveal-block[data-visible='true'] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-block {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Royal Footer */
+.royal-footer {
+  background: var(--royal-maroon-deep);
+  color: var(--royal-ivory);
+  border-top: 4px solid var(--royal-gold);
+  padding: 3rem 0 2.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 780px) {
+  .footer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.footer-heading {
+  color: var(--royal-gold-champagne);
+  font-size: 1.15rem;
+  margin-bottom: 0.85rem;
+}
+
+.footer-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.footer-btn {
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--royal-gold);
+  background: rgba(232, 201, 122, 0.14);
+  color: var(--royal-gold-light);
+  cursor: pointer;
+}
+
+.footer-btn:hover {
+  background: rgba(232, 201, 122, 0.25);
+}
+
+.footer-signoff {
+  margin-top: 2.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(232, 201, 122, 0.28);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  color: var(--royal-gold-light);
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <rect width="600" height="760" fill="#FAF3E3"/>
+  <rect x="26" y="26" width="548" height="708" fill="none" stroke="#4A0E17" stroke-width="3"/>
+  <rect x="38" y="38" width="524" height="684" fill="none" stroke="#C99E46" stroke-width="1.5"/>
+  <path d="M130 620 L130 270 Q300 160 470 270 L470 620" fill="none" stroke="#4A0E17" stroke-width="5"/>
+  <path d="M170 620 L170 295 Q300 205 430 295 L430 620" fill="none" stroke="#C99E46" stroke-width="2.5"/>
+  <polygon points="300,360 345,450 255,450" fill="#C99E46" opacity="0.8"/>
+  <polygon points="300,395 330,450 270,450" fill="#4A0E17" opacity="0.85"/>
+  <ellipse cx="300" cy="485" rx="75" ry="18" fill="#6B1220"/>
+  <text x="300" y="565" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4A0E17" letter-spacing="3">PAVITRA MANDAP</text>
+  <text x="300" y="598" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#6B1220">SAPTA-PADI &amp; MANGALASHTAK</text>
+</svg>
