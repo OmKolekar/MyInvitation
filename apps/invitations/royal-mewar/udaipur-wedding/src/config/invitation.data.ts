@@ -11,7 +11,7 @@ export interface CeremonyEvent {
   isoEnd: string;
   dressCode: LocalizedText;
   venueName: LocalizedText;
-  description: LocalizedText;
+  description?: LocalizedText;
 }
 
 export interface FamilySide {
@@ -333,11 +333,6 @@ export const INVITATION_DATA: InvitationData = {
         mr: 'राजदरबार प्रांगण, कोरेगाव पार्क, पुणे',
         hi: 'राजदरबार प्रांगण, कोरेगांव पार्क, पुणे',
         en: 'Rajdarbar Courtyard, Koregaon Park, Pune'
-      },
-      description: {
-        mr: 'समई-दिव्यांच्या लखलखाटात केशर पुरणपोळी, आम्रखंड, मसालेभात आणि अस्सल कोल्हापुरी-पुणेरी पक्वान्नांची शाही पंगत.',
-        hi: 'दीपों की आभा में केसर पूरणपोली, आम्रखंड, मसालेभात और पारंपरिक मराठी व्यंजनों की भव्य पंगत।',
-        en: 'Sumptuous Marathi royal banquet featuring Kesar Puranpoli, Amrakhand, Masalebhat, and heritage delicacies.'
       }
     }
   ],

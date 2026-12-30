@@ -69,6 +69,96 @@
 }
 
 /* Venue & Gallery */
+.venue-grid {
+  align-items: stretch;
+}
+
+.venue-location-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  gap: 1.35rem;
+}
+
+.venue-location-header {
+  display: grid;
+  justify-items: center;
+  gap: 0.55rem;
+}
+
+.venue-pin-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--royal-maroon);
+  color: var(--royal-gold-light);
+  border: 1.5px solid var(--royal-gold);
+}
+
+.venue-address {
+  color: var(--royal-ink-muted);
+  max-width: 34ch;
+}
+
+.venue-sanctuary-seal {
+  width: 100%;
+  padding: 1rem 0.85rem;
+  border-radius: 10px;
+  border: 1px dashed var(--royal-gold);
+  background: rgba(250, 243, 227, 0.72);
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+}
+
+.venue-coords {
+  font-family: var(--font-latin);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--royal-maroon);
+}
+
+.venue-cta-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.venue-map-btn {
+  min-width: min(100%, 240px);
+}
+
+.venue-hospitality-card {
+  display: grid;
+  gap: 1rem;
+  align-content: space-between;
+}
+
+.venue-info-item {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.venue-info-item + .venue-info-item {
+  padding-top: 0.9rem;
+  border-top: 1px dashed rgba(184, 139, 50, 0.55);
+}
+
+.venue-info-item h3,
+.venue-info-item h4 {
+  font-size: 1.1rem;
+}
+
+.venue-info-item p {
+  color: var(--royal-ink-muted);
+}
+
 .royal-cta-btn {
   display: inline-flex;
   align-items: center;

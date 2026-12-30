@@ -29,7 +29,7 @@ export function EventCard({ event, locale, labels }: EventCardProps) {
           <strong>{labels.dressCodeLabel}:</strong> {pickText(event.dressCode, locale)}
         </p>
       </div>
-      <p>{pickText(event.description, locale)}</p>
+      {event.description ? <p>{pickText(event.description, locale)}</p> : null}
     </GoldFiligreeFrame>
   );
 }

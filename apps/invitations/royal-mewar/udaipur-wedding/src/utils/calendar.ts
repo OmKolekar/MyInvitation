@@ -20,10 +20,10 @@ function buildVEventBlock(
 ): string[] {
   const summary = escapeIcsText(pickText(event.title, locale), 160);
   const location = escapeIcsText(pickText(event.venueName, locale), 200);
-  const description = escapeIcsText(
-    `${pickText(event.description, locale)} (${pickText(event.dressCode, locale)})`,
-    450
-  );
+  const rawDescription = event.description
+    ? `${pickText(event.description, locale)} (${pickText(event.dressCode, locale)})`
+    : pickText(event.dressCode, locale);
+  const description = escapeIcsText(rawDescription, 450);
 
   return [
     'BEGIN:VEVENT',
